@@ -75,9 +75,11 @@ Doesn't return anything
 
 ```
 -- Change soccer ball radius from 0.365 to 3.0
--- If you are using realistic gameplay you may need to edit "AttribDBRuntime_simulation" instead of "AttribDBRuntime_gameplayattribdb"
+function TestPostGameplayDatabaseInit__OnEvent()
+    LE.gameplay_attribulator_manager:SetVar("gp_physics/gp_physics_soccerball/Soccerball_Radius", "3.0")
+end
 
-LE.gameplay_attribulator_manager:SetVar("AttribDBRuntime_gameplayattribdb/gp_physics/gp_physics_soccerball/Soccerball_Radius", "3.0")
+AddEventHandler("post__GameplayDatabaseInitEvent", TestPostGameplayDatabaseInit__OnEvent)
 ```
 
 ## SetFloatValue
@@ -105,9 +107,11 @@ Doesn't return anything
 
 ```
 -- Change soccer ball radius from 0.365 to 3.0
--- If you are using realistic gameplay you may need to edit "AttribDBRuntime_simulation" instead of "AttribDBRuntime_gameplayattribdb"
+function TestPostGameplayDatabaseInit__OnEvent()
+    LE.gameplay_attribulator_manager:SetFloatValue("gp_physics/gp_physics_soccerball/Soccerball_Radius", "3.0")
+end
 
-LE.gameplay_attribulator_manager:SetFloatValue("AttribDBRuntime_gameplayattribdb/gp_physics/gp_physics_soccerball/Soccerball_Radius", 3.0)
+AddEventHandler("post__GameplayDatabaseInitEvent", TestPostGameplayDatabaseInit__OnEvent)
 ```
 
 ## SetIntValue
@@ -134,7 +138,11 @@ Doesn't return anything
 > *Example*
 
 ```
-LE.gameplay_attribulator_manager:SetIntValue("AttribDBRuntime_gameplayattribdb/gp_ballhandler/gp_ballhandler_freemove/TrackBackAssistance_MaxAssistanceDuration", 90)
+function TestPostGameplayDatabaseInit__OnEvent()
+    LE.gameplay_attribulator_manager:SetIntValue("gp_ballhandler/gp_ballhandler_freemove/TrackBackAssistance_MaxAssistanceDuration", 90)
+end
+
+AddEventHandler("post__GameplayDatabaseInitEvent", TestPostGameplayDatabaseInit__OnEvent)
 
 ```
 
@@ -187,8 +195,12 @@ Type of the variable as string
 > *Example*
 
 ```
-print(LE.gameplay_attribulator_manager:GetVarType("AttribDBRuntime_gameplayattribdb/gp_physics/gp_physics_soccerball/Soccerball_Radius"))
-print(LE.gameplay_attribulator_manager:GetVarType("AttribDBRuntime_gameplayattribdb/gp_ballhandler/gp_ballhandler_freemove/TrackBackAssistance_MaxAssistanceDuration"))
+function TestPostGameplayDatabaseInit__OnEvent()
+    print(LE.gameplay_attribulator_manager:GetVarType("gp_physics/gp_physics_soccerball/Soccerball_Radius"))
+    print(LE.gameplay_attribulator_manager:GetVarType("gp_ballhandler/gp_ballhandler_freemove/TrackBackAssistance_MaxAssistanceDuration"))
+end
+
+AddEventHandler("post__GameplayDatabaseInitEvent", TestPostGameplayDatabaseInit__OnEvent)
 ```
 
 ```
@@ -219,7 +231,7 @@ Value of the variable as [float](https://learn.microsoft.com/en-us/cpp/cpp/data-
 > *Example*
 
 ```
-print(string.format("%.3f", LE.gameplay_attribulator_manager:GetFloatValue("AttribDBRuntime_gameplayattribdb/gp_physics/gp_physics_soccerball/Soccerball_Radius")))
+print(string.format("%.3f", LE.gameplay_attribulator_manager:GetFloatValue("gp_physics/gp_physics_soccerball/Soccerball_Radius")))
 
 ```
 
@@ -250,7 +262,7 @@ Value of the variable as [int](https://learn.microsoft.com/en-us/cpp/cpp/data-ty
 > *Example*
 
 ```
-print(LE.gameplay_attribulator_manager:GetIntValue("AttribDBRuntime_gameplayattribdb/gp_ballhandler/gp_ballhandler_freemove/TrackBackAssistance_MaxAssistanceDuration"))
+print(LE.gameplay_attribulator_manager:GetIntValue("gp_ballhandler/gp_ballhandler_freemove/TrackBackAssistance_MaxAssistanceDuration"))
 
 ```
 

@@ -20,6 +20,7 @@ Examples of scripts using events:
 *List of game events that can be used*
 
 * [LEInitDoneEvent](#LEInitDoneEvent)
+* [PressAnyKeyReachedEvent ](#PressAnyKeyReachedEvent)
 * [CareerModeEvent](#CareerModeEvent)
 
 
@@ -39,6 +40,30 @@ void LEInitDoneEvent()
 - LEInitDoneEvent        (execute before original function)
 - pre__LEInitDoneEvent   (execute before original function)
 - post__LEInitDoneEvent  (execute after original function) 
+
+## PressAnyKeyReachedEvent
+
+*This function is triggered when the game reaches "Press Any Key" screen.
+
+
+> *Original function declaration*
+
+```
+void PressAnyKeyReachedEvent()
+```
+
+> *Example*
+```
+function TestPressAnyKeyReached__OnEvent()
+    print("Press Any Key Reached")
+end
+
+AddEventHandler("PressAnyKeyReachedEvent", TestPressAnyKeyReached__OnEvent)
+```
+
+> *Allowed event names*
+
+- PressAnyKeyReachedEvent        (execute before original function)
 
 ## CareerModeEvent
 

@@ -32,6 +32,7 @@ The biggest improvements since previous version of my LUA API are:
 * [Game Localization Manager](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/LUA-API-v2-Game-Localization-Manager)
 * [Player Development Manager](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/LUA-API-v2-Player-Development-Manager)
 * [Legacy Files](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/LUA-API-v2-Legacy-Files)
+* [std::filesystem](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/LUA-API-v2-std-filesystem)
 
 ## LE_VERSION
 
