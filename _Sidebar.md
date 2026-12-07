@@ -3,6 +3,7 @@
 * [LUA API v2](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/LUA-API-v2)
 * Guides
     * [Creating Player](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Create-Player)
+        * [Bulk Create](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Bulk-Create-Players)
     * [Editing Manager](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Editing-Manager)
         * [Generating Miniface](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Generating-Manager-Miniface)
         * [Importing Miniface](https://github.com/xAranaktu/FC-27-Live-Editor/wiki/Importing-Manager-Miniface)
